@@ -1,0 +1,21 @@
+clinic_id,clinic_name,city,region,active_flag,total_bills,total_net_amount,total_paid_success,collection_rate_pct
+CL001,CareBridge Clinic 01,Bengaluru,South,True,301,1754850.95,489191.79000000004,27.88
+CL002,CareBridge Clinic 02,Chennai,South,True,305,1705966.25,483479.36,28.34
+CL003,CareBridge Clinic 03,Erode,South,True,290,1653586.51,546577.22,33.05
+CL004,CareBridge Clinic 04,Coimbatore,South,True,314,1722765.67,584699.4199999999,33.94
+CL005,CareBridge Clinic 05,Mysuru,South,True,288,1566377.06,391387.02,24.99
+CL006,CareBridge Clinic 06,Salem,South,True,289,1608142.02,522201.8700000001,32.47
+CL007,CareBridge Clinic 07,Madurai,South,True,310,1793707.86,567921.0800000001,31.66
+CL008,CareBridge Clinic 08,Hyderabad,South,True,286,1654391.42,501842.50000000006,30.33
+CL009,CareBridge Clinic 09,Bengaluru,South,True,323,1896916.48,532414.4,28.07
+CL010,CareBridge Clinic 10,Chennai,South,False,314,1858716.71,558757.96,30.06
+CL011,CareBridge Clinic 11,Erode,South,True,267,1507077.3,493277.4700000001,32.73
+CL012,CareBridge Clinic 12,Coimbatore,South,True,287,1596260.19,450888.4700000001,28.25
+CL013,CareBridge Clinic 13,Mysuru,South,True,316,1814135.55,506547.86000000004,27.92
+CL014,CareBridge Clinic 14,Salem,South,True,312,1746281.4,488490.02999999997,27.97
+CL015,CareBridge Clinic 15,Madurai,South,True,334,1884161.43,648964.82,34.44
+CL016,CareBridge Clinic 16,Hyderabad,South,True,312,1717971.84,511100.24000000005,29.75
+CL017,CareBridge Clinic 17,Bengaluru,South,True,284,1649090.62,517534.91000000003,31.38
+CL018,CareBridge Clinic 18,Chennai,South,True,290,1670073.11,504883.32,30.23
+CL019,CareBridge Clinic 19,Erode,South,True,288,1581231.66,478008.41000000003,30.23
+CL020,CareBridge Clinic 20,Coimbatore,South,False,290,1539743.03,461469.87,29.97

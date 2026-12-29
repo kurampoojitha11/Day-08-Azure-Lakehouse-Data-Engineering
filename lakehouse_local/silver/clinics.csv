@@ -1,0 +1,21 @@
+clinic_id,clinic_name,city,region,active_flag
+CL001,CareBridge Clinic 01,Bengaluru,South,True
+CL002,CareBridge Clinic 02,Chennai,South,True
+CL003,CareBridge Clinic 03,Erode,South,True
+CL004,CareBridge Clinic 04,Coimbatore,South,True
+CL005,CareBridge Clinic 05,Mysuru,South,True
+CL006,CareBridge Clinic 06,Salem,South,True
+CL007,CareBridge Clinic 07,Madurai,South,True
+CL008,CareBridge Clinic 08,Hyderabad,South,True
+CL009,CareBridge Clinic 09,Bengaluru,South,True
+CL010,CareBridge Clinic 10,Chennai,South,False
+CL011,CareBridge Clinic 11,Erode,South,True
+CL012,CareBridge Clinic 12,Coimbatore,South,True
+CL013,CareBridge Clinic 13,Mysuru,South,True
+CL014,CareBridge Clinic 14,Salem,South,True
+CL015,CareBridge Clinic 15,Madurai,South,True
+CL016,CareBridge Clinic 16,Hyderabad,South,True
+CL017,CareBridge Clinic 17,Bengaluru,South,True
+CL018,CareBridge Clinic 18,Chennai,South,True
+CL019,CareBridge Clinic 19,Erode,South,True
+CL020,CareBridge Clinic 20,Coimbatore,South,False

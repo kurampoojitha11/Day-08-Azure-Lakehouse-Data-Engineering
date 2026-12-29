@@ -1,0 +1,21 @@
+clinic_id,clinic_name,city,region,active_flag,_source_file,_batch_id
+CL001,CareBridge Clinic 01,Bengaluru,South,true,clinics.csv,batch_local_001
+CL002,CareBridge Clinic 02,Chennai,South,true,clinics.csv,batch_local_001
+CL003,CareBridge Clinic 03,Erode,South,true,clinics.csv,batch_local_001
+CL004,CareBridge Clinic 04,Coimbatore,South,true,clinics.csv,batch_local_001
+CL005,CareBridge Clinic 05,Mysuru,South,true,clinics.csv,batch_local_001
+CL006,CareBridge Clinic 06,Salem,South,true,clinics.csv,batch_local_001
+CL007,CareBridge Clinic 07,Madurai,South,true,clinics.csv,batch_local_001
+CL008,CareBridge Clinic 08,Hyderabad,South,true,clinics.csv,batch_local_001
+CL009,CareBridge Clinic 09,Bengaluru,South,true,clinics.csv,batch_local_001
+CL010,CareBridge Clinic 10,Chennai,South,false,clinics.csv,batch_local_001
+CL011,CareBridge Clinic 11,Erode,South,true,clinics.csv,batch_local_001
+CL012,CareBridge Clinic 12,Coimbatore,South,true,clinics.csv,batch_local_001
+CL013,CareBridge Clinic 13,Mysuru,South,true,clinics.csv,batch_local_001
+CL014,CareBridge Clinic 14,Salem,South,true,clinics.csv,batch_local_001
+CL015,CareBridge Clinic 15,Madurai,South,true,clinics.csv,batch_local_001
+CL016,CareBridge Clinic 16,Hyderabad,South,true,clinics.csv,batch_local_001
+CL017,CareBridge Clinic 17,Bengaluru,South,true,clinics.csv,batch_local_001
+CL018,CareBridge Clinic 18,Chennai,South,true,clinics.csv,batch_local_001
+CL019,CareBridge Clinic 19,Erode,South,true,clinics.csv,batch_local_001
+CL020,CareBridge Clinic 20,Coimbatore,South,false,clinics.csv,batch_local_001

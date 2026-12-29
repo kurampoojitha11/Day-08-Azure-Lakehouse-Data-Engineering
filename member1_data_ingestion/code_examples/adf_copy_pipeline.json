@@ -1,0 +1,21 @@
+{
+  "name": "pl_ingest_carebridge_raw",
+  "properties": {
+    "activities": [
+      {
+        "name": "Copy_CSV_To_ADLS_Raw",
+        "type": "Copy",
+        "inputs": [
+          {
+            "referenceName": "ds_source_csv"
+          }
+        ],
+        "outputs": [
+          {
+            "referenceName": "ds_adls_raw_landing"
+          }
+        ]
+      }
+    ]
+  }
+}
